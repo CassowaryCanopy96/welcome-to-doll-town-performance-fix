@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cassowarycanopy96.github.io/welcome-to-doll-town-performance-fix/sitemap.xml
